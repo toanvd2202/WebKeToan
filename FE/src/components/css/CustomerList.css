@@ -1,0 +1,150 @@
+.customer-container {
+    background: #f8fcff;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.customer-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.customer-header h4 {
+    margin: 0;
+}
+
+.add-btn {
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.add-btn:hover {
+    background-color: #2563eb;
+}
+
+.customer-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+.customer-table th,
+.customer-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+.customer-table th {
+    background-color: #e6f0ff;
+    font-weight: 600;
+}
+
+.action-cell {
+    text-align: center;
+}
+
+.action-btn {
+    border: none;
+    background: none;
+    cursor: pointer;
+    margin: 0 4px;
+    font-size: 16px;
+}
+
+.action-btn.view {
+    color: #007bff;
+}
+
+.action-btn.edit {
+    color: #ffc107;
+}
+
+.action-btn.delete {
+    color: #dc3545;
+}
+
+.customer-form {
+    background-color: transparent;
+    padding: 0px;
+    border-radius: 0px;
+}
+
+.form-grid {
+    display: grid;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.form-grid label {
+    font-weight: 500;
+}
+
+.form-grid input {
+    width: 100%;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.form-actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.save-btn {
+    background-color: #4caf50;
+    color: white;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.cancel-btn {
+    background-color: #ccc;
+    color: black;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+}
+
+.field label {
+    font-size: 14px;
+    margin-bottom: 4px;
+    color: #000;
+    font-weight: 400;
+}
+
+.field input {
+    background-color: #e8e8e8;
+    border: none;
+    border-radius: 3px;
+    height: 24px;
+    padding: 4px 6px;
+    font-size: 14px;
+    outline: none;
+}
+
+.field input:focus {
+    background-color: #f0f0f0;
+}

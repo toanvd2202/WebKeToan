@@ -1,0 +1,53 @@
+.user-info-container {
+    padding: 20px;
+    background-color: #e0f7ff;
+    border-radius: 8px;
+    width: 80%;
+    margin: 20px auto;
+}
+
+.user-info-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.user-info-actions button {
+    background-color: #ccc;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.user-info-actions button:hover {
+    background-color: #b0e0ff;
+}
+
+.user-info-box {
+    background-color: white;
+    padding: 20px;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.user-info-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    gap: 15px;
+}
+
+.user-info-row label {
+    width: 120px;
+    font-weight: 500;
+}
+
+.user-info-row input {
+    flex: 1;
+    padding: 6px 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}

@@ -1,0 +1,55 @@
+.balance-sheet {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    margin: 0 auto;
+}
+
+.balance-sheet h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #003366;
+    text-transform: uppercase;
+}
+
+.balance-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    background: #fafafa;
+    font-size: 15px;
+}
+
+.balance-table th,
+.balance-table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    vertical-align: top;
+}
+
+.balance-table th {
+    background-color: #e3f2fd;
+    text-align: center;
+    font-weight: bold;
+}
+
+.section-row td {
+    background-color: #bbdefb;
+    font-weight: bold;
+    text-align: center;
+}
+
+.total-row td {
+    background-color: #90caf9;
+    font-weight: bold;
+}
+
+.balance-table td div {
+    margin: 2px 0;
+}
+
+.report-content {
+    margin-top: 20px;
+}
